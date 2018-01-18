@@ -33,7 +33,8 @@ fontsize=12
       <w>170</w>
       <h>40</h>
     </coordinates>
-    <panel_attributes>Список перепросмотра
+    <panel_attributes>bg=#FFDDEE
+Список перепросмотра
 по времени</panel_attributes>
     <additional_attributes/>
   </element>
@@ -57,7 +58,8 @@ fontsize=12
       <w>160</w>
       <h>40</h>
     </coordinates>
-    <panel_attributes>Произвольный список
+    <panel_attributes>bg=#DDDDFF
+Произвольный список
 перепросмотра
 </panel_attributes>
     <additional_attributes/>
@@ -70,7 +72,8 @@ fontsize=12
       <w>590</w>
       <h>30</h>
     </coordinates>
-    <panel_attributes>Карта жизни человека</panel_attributes>
+    <panel_attributes>bg=#DDFFFF
+Карта жизни человека</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
@@ -93,7 +96,8 @@ m2=*</panel_attributes>
       <w>140</w>
       <h>40</h>
     </coordinates>
-    <panel_attributes>Временная
+    <panel_attributes>bg=#FFDDEE
+Временная
 категория списка</panel_attributes>
     <additional_attributes/>
   </element>
@@ -130,7 +134,8 @@ m2=*
       <w>140</w>
       <h>40</h>
     </coordinates>
-    <panel_attributes>Произвольная
+    <panel_attributes>bg=#DDDDFF
+Произвольная
 категория списка</panel_attributes>
     <additional_attributes/>
   </element>
@@ -162,24 +167,25 @@ m2=*
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>190</x>
+      <x>180</x>
       <y>330</y>
-      <w>30</w>
-      <h>140</h>
+      <w>70</w>
+      <h>160</h>
     </coordinates>
     <panel_attributes>lt=&lt;-
 m1=*</panel_attributes>
-    <additional_attributes>10.0;120.0;10.0;10.0</additional_attributes>
+    <additional_attributes>50.0;130.0;10.0;130.0;10.0;10.0</additional_attributes>
   </element>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>80</x>
+      <x>230</x>
       <y>450</y>
-      <w>390</w>
+      <w>250</w>
       <h>50</h>
     </coordinates>
-    <panel_attributes>Основной элемент списка перепросмотра</panel_attributes>
+    <panel_attributes>bg=#DDFFDD
+Элемент списка перепросмотра</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
@@ -197,25 +203,14 @@ m1=*</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>440</x>
-      <y>100</y>
+      <x>460</x>
+      <y>210</y>
       <w>30</w>
-      <h>370</h>
+      <h>260</h>
     </coordinates>
     <panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
 m2=*</panel_attributes>
-    <additional_attributes>10.0;10.0;10.0;350.0</additional_attributes>
-  </element>
-  <element>
-    <id>UMLClass</id>
-    <coordinates>
-      <x>80</x>
-      <y>530</y>
-      <w>100</w>
-      <h>30</h>
-    </coordinates>
-    <panel_attributes>Событие</panel_attributes>
-    <additional_attributes/>
+    <additional_attributes>10.0;10.0;10.0;240.0</additional_attributes>
   </element>
   <element>
     <id>UMLClass</id>
@@ -225,13 +220,26 @@ m2=*</panel_attributes>
       <w>100</w>
       <h>30</h>
     </coordinates>
-    <panel_attributes>Объект</panel_attributes>
+    <panel_attributes>bg=#DDFFDD
+Событие</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>380</x>
+      <y>530</y>
+      <w>100</w>
+      <h>30</h>
+    </coordinates>
+    <panel_attributes>bg=#DDFFDD
+Объект</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>120</x>
+      <x>270</x>
       <y>490</y>
       <w>30</w>
       <h>60</h>
@@ -242,7 +250,7 @@ m2=*</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>260</x>
+      <x>410</x>
       <y>490</y>
       <w>30</w>
       <h>60</h>
@@ -253,7 +261,7 @@ m2=*</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>250</x>
+      <x>400</x>
       <y>550</y>
       <w>70</w>
       <h>70</h>
@@ -265,7 +273,7 @@ m2=*</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>90</x>
+      <x>240</x>
       <y>550</y>
       <w>70</w>
       <h>70</h>
@@ -277,7 +285,7 @@ m2=*</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>170</x>
+      <x>320</x>
       <y>520</y>
       <w>80</w>
       <h>40</h>
@@ -289,12 +297,13 @@ r1=*</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>560</x>
+      <x>570</x>
       <y>450</y>
-      <w>110</w>
+      <w>100</w>
       <h>50</h>
     </coordinates>
-    <panel_attributes>Произвольная
+    <panel_attributes>bg=#DDFFDD
+Произвольная
 связь</panel_attributes>
     <additional_attributes/>
   </element>
@@ -302,18 +311,18 @@ r1=*</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>600</x>
-      <y>100</y>
+      <y>210</y>
       <w>30</w>
-      <h>370</h>
+      <h>260</h>
     </coordinates>
     <panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
 m2=*</panel_attributes>
-    <additional_attributes>10.0;10.0;10.0;350.0</additional_attributes>
+    <additional_attributes>10.0;10.0;10.0;240.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>460</x>
+      <x>470</x>
       <y>440</y>
       <w>120</w>
       <h>40</h>
@@ -325,7 +334,7 @@ r1=объект 1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>460</x>
+      <x>470</x>
       <y>470</y>
       <w>120</w>
       <h>40</h>
@@ -333,5 +342,30 @@ r1=объект 1</panel_attributes>
     <panel_attributes>lt=&lt;-
 r1=объект 2</panel_attributes>
     <additional_attributes>10.0;20.0;100.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>450</x>
+      <y>180</y>
+      <w>220</w>
+      <h>40</h>
+    </coordinates>
+    <panel_attributes>bg=#DDFFDD
+Основные элементы
+списка перепросмотра</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>530</x>
+      <y>100</y>
+      <w>30</w>
+      <h>100</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
+</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;80.0</additional_attributes>
   </element>
 </diagram>
